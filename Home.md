@@ -1,1 +1,1 @@
-Welcome to the mclogin001 wiki!
+[계정정보](https://github.com/MZCGardenPark/mclogin001/wiki/Looker-%EA%B3%84%EC%A0%95-%EC%A0%95%EB%B3%B4)
