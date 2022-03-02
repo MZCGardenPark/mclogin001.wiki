@@ -1,3 +1,5 @@
-ID: sjjin@mz.co.kr
+ID
+sjjin@mz.co.kr
 
-PW: MZlooker1234!!
+PW
+MZlooker1234!!
