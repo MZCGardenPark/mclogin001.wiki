@@ -1,1 +1,1 @@
-.
+¡ Looker Webpage Wiki !
