@@ -8,6 +8,14 @@ PW
 
 MZlooker1234!!
 
+디비
+jungwonaprk@mz.co.kr
+
+rkems12!
+
+
+
+
 로그인화면
 
 https://megazonepartner.cloud.looker.com/dashboards/82 
