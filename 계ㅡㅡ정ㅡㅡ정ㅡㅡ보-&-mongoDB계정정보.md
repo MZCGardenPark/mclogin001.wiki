@@ -10,7 +10,7 @@ MZlooker1234!!
 
 디비
 
-jungwonaprk@mz.co.kr
+jungwonpark@mz.co.kr
 
 rkems12!
 
