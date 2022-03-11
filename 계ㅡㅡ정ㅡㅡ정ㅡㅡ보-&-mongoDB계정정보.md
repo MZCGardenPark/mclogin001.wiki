@@ -6,7 +6,7 @@ sjjin@mz.co.kr
 PW
 
 
-MZlooker1234!!
+MZClooker1234!!
 
 디비
 
